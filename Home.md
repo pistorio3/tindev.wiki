@@ -1,4 +1,4 @@
-Etapas em vídeo:
-Backend: https://www.youtube.com/watch?v=AE214uRJ2UQ
-Frontend: https://www.youtube.com/watch?v=6GkxV2GObIA
+# Etapas em vídeo:
+## Backend: https://www.youtube.com/watch?v=AE214uRJ2UQ
+## Frontend: https://www.youtube.com/watch?v=6GkxV2GObIA
 
